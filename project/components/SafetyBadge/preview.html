@@ -1,24 +1,64 @@
-<!-- @dsCard group="Page chrome" height=233 -->
+<!-- @dsCard group="Page chrome" height=820 -->
 <!doctype html>
 <html lang="sv">
 <head>
 <meta charset="utf-8">
 <title>SafetyBadge</title>
-<style>.pv{padding:20px}</style>
+<style>.pv{padding:20px; display:grid; gap:10px}
+.pv .lbl{margin:8px 0 0; font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.pv .hero{border-radius:12px}
+.pv .open{display:flex; justify-content:flex-end}
+.pv .safety{margin-bottom:0}
+.pv .hero .brandrow:last-child{margin-bottom:0}</style>
 </head>
 <body>
 <div class="pv">
+  <p class="lbl">Standard: vikt, sist i hjältens .brandmeta (klicka på den)</p>
+  <header class="hero hero--compact">
+    <div class="hero__inner">
+      <div class="brandrow">
+        <div class="brandleft"><span class="apptag">Appens namn</span></div>
+        <div class="brandmeta">
+          <button type="button" class="safety-pill" popovertarget="pvSafety">
+            <span class="shield" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 8-7 9-4-1-7-4.6-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="score">Säkerhet <b>9/10</b></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="safety-pop" id="pvSafety" popover>
+          <p class="safety-pop__title">Så skyddas Appens namn</p>
+          <ul class="facts"><li>Entra-låst till ekonomigruppen</li><li>Externa konton blockerade</li><li>Endast aggregerad statistik – ingen PII</li></ul>
+          <p class="rev">Granskad 5 sep 2026</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero__copy"><h1>Sidans titel</h1></div>
+    </div>
+  </header>
+  <p class="lbl">Utvikt</p>
+  <div class="open"><div class="safety-pop">
+          <p class="safety-pop__title">Så skyddas Appens namn</p>
+          <ul class="facts"><li>Entra-låst till ekonomigruppen</li><li>Externa konton blockerade</li><li>Endast aggregerad statistik – ingen PII</li></ul>
+          <p class="rev">Granskad 5 sep 2026</p>
+  </div></div>
+  <p class="lbl">Ej granskad ännu</p>
+  <div class="hero hero--compact"><div class="hero__inner"><div class="brandrow"><div class="brandleft"><span class="apptag">Appens namn</span></div><div class="brandmeta">
+          <button type="button" class="safety-pill unreviewed" popovertarget="pvSafety2">
+            <span class="shield" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 8-7 9-4-1-7-4.6-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="score">Säkerhet: ej granskad</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="safety-pop" id="pvSafety2" popover>
+          <p class="safety-pop__title">Så skyddas Appens namn</p>
+          <ul class="facts"><li>Entra-låst till personalen</li></ul>
+          <p class="rev">Granskad —</p>
+          </div>
+  </div></div></div></div>
+  <p class="lbl">Sida utan hjälte: den öppna raden</p>
   <div class="safety" role="note" aria-label="Säkerhetsnivå">
-    <span class="shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 8-7 9-4-1-7-4.6-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+    <span class="shield"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.4-3 8-7 9-4-1-7-4.6-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
     <span class="score">Säkerhet <b>9/10</b></span>
     <span class="facts"><span>Entra-låst till ekonomigruppen</span><span>Externa konton blockerade</span><span>Endast aggregerad statistik – ingen PII</span></span>
     <span class="rev">Granskad 5 sep 2026</span>
-  </div>
-  <div class="safety" role="note" aria-label="Säkerhetsnivå">
-    <span class="shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 8-7 9-4-1-7-4.6-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-    <span class="score unreviewed">Säkerhet: ej granskad ännu</span>
-    <span class="facts"><span>Entra-låst till personalen</span></span>
-    <span class="rev">Granskad —</span>
   </div>
 </div>
 </body>

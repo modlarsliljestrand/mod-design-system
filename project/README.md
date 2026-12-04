@@ -40,7 +40,7 @@ mod is the master brand of mod:group, and its colour is blue: *blått signalerar
 ### Space and layout
 
 - One content column: `.wrap`, at most `wrap-max` (1180px) wide, with `gutter` (28px) sides, `gutter-phone` (16px) on phones.
-- **The page skeleton:** the Hero, then a NavBar or SearchBar overlapping it by 26px, then `main.wrap` with the SafetyBadge (when the page has no SecurityCard) and the sections, then the Footer.
+- **The page skeleton:** the Hero (the UserChip and the folded SafetyBadge in its top-right corner), then a NavBar or SearchBar overlapping it by 26px, then `main.wrap` with the sections, then the Footer. A page with no hero opens `main.wrap` with the SafetyBadge's open row.
 - Tiles sit in `.grid`: `repeat(auto-fill, minmax(min(268px,100%), 1fr))` with `gap-lg` (16px) gaps. Sections are `section-gap` (40px) apart, each led by a SectionHead.
 - Breakpoints: `bp-tablet` (1000px), where the chip and security card stop floating, and `bp-phone` (560px), where everything becomes one column. A page never scrolls sideways at 375px.
 - Outside the browser, the manual's grids apply: A4 is 8 columns × 10 rows with 15mm side and 20mm top/bottom margins and a 4mm gutter; 1920×1080 is 12 columns × 10 rows with 80px side and 90px top/bottom margins and a 15px gutter. An optional 50 / 30 / 20 split gives harmony.

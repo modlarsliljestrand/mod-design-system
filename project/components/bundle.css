@@ -114,6 +114,39 @@ code{font-family:var(--font-mono); font-size:12.5px; background:var(--code-bg); 
 .safety .rev{margin-left:auto; font-size:12px; color:var(--muted); white-space:nowrap}
 @media (max-width:760px){.safety .rev{margin-left:0}}
 
+/* ============ SAFETY BADGE, FOLDED (the standard: a pill, last in the hero's .brandmeta) ============ */
+/* <button popovertarget> + [popover]: no script, so it works under a CSP that blocks inline scripts. Esc and a
+   click outside fold it back, and the panel opens in the top layer, so the hero's overflow:hidden cannot clip it.
+   Anchored under the pill where CSS anchor positioning exists; elsewhere the browser centres it. */
+.safety-pill{display:inline-flex; align-items:center; gap:8px; cursor:pointer; font:inherit;
+  font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--on-hero);
+  background:var(--hero-glass); border:1px solid var(--hero-glass-line); border-radius:999px;
+  padding:4px 12px 4px 4px; white-space:nowrap}
+.safety-pill:hover{border-color:var(--accent)}
+.safety-pill:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+.safety-pill .shield{width:24px; height:24px; border-radius:50%; display:grid; place-items:center;
+  background:var(--ok-bg); color:var(--ok-ink); flex:none}
+.safety-pill .shield svg{width:14px; height:14px}
+.safety-pill .score b{color:var(--accent); font-weight:800}
+.safety-pill .chev{width:14px; height:14px; transition:rotate .18s ease}
+.safety-pill:has(+ .safety-pop:popover-open) .chev{rotate:180deg}
+.safety-pill.unreviewed .shield{background:var(--warn-bg); color:var(--warn-ink)}
+.safety-pop{width:min(340px, calc(100vw - 32px)); padding:14px 16px; text-align:left;
+  background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:12px;
+  box-shadow:var(--shadow)}
+.safety-pop__title{margin:0 0 10px; font-size:13.5px; font-weight:700}
+.safety-pop .facts{list-style:none; margin:0 0 12px; padding:0; display:grid; gap:7px; font-size:13px}
+.safety-pop .facts li{display:flex; align-items:baseline; gap:9px}
+.safety-pop .facts li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--ok-ink);
+  flex:none; translate:0 -1px}
+.safety-pop .rev{margin:0; padding-top:10px; border-top:1px solid var(--line); font-size:12px; color:var(--muted)}
+@supports (position-area: block-end) {
+  .safety-pop{inset:auto; margin:8px 0 0; position-area:block-end span-inline-start;
+    position-try-fallbacks:flip-inline, flip-block, flip-block flip-inline}
+}
+@supports not selector(:popover-open) { .safety-pop{display:none} }
+@media print{.safety-pill, .safety-pop{display:none !important}}
+
 /* ============ NAV + SEARCH (they overlap the hero by 26px) ============ */
 .navbar, .toolbar{position:relative; z-index:2; margin-top:-26px}
 .nav{display:flex; align-items:center; gap:6px; background:var(--card); border:1px solid var(--line);

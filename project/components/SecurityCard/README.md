@@ -12,4 +12,4 @@ The hero's security card: the honest overall score out of 10 in lime, a ten-segm
 - Give it `role="note"` and an `aria-label` that names the app.
 - On phones it becomes one row: the score and the review date stay, the bar and rows hide.
 - Contrast: from 1000px up the card floats into the hero's glow, where *Samlad säkerhetsnivå* measures 3.8:1 and the footnote 4.2:1 on the glass (the code's values, kept). The score and the rows pass.
-- A page without a hero carries the SafetyBadge instead.
+- New pages carry the folded SafetyBadge in `.brandmeta` instead (the standard since 2026-12-03); the SecurityCard stays where a portal already has it. A page without a hero carries the SafetyBadge's open row.

@@ -1,6 +1,6 @@
 # SafetyBadge
 
-The safety badge every mod app carries: folded into a pill in the hero's top-right corner ("Säkerhet 7/10") that opens a small panel with two to four concrete facts about what protects the app, and the review date.
+The safety badge every MOD app carries: folded into a pill in the hero's top-right corner ("Säkerhet 7/10") that opens a small panel with two to four concrete facts about what protects the app, and the review date.
 
 **Where:** last in the Hero's `.brandmeta`, under the UserChip. The standard since 2026-12-03, on every page of every app; the pages of one app carry the same badge and change together. A page with no hero carries the open row (`.safety`) first in `main.wrap` instead.
 

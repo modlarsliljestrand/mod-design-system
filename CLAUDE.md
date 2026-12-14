@@ -1,12 +1,12 @@
-# mod Design System — public mirror
+# MOD Design System — public mirror
 
-A byte-for-byte public copy of the mod Design System kept on claude.ai
+A byte-for-byte public copy of the MOD Design System kept on claude.ai
 (<https://claude.ai/artifact/AaJDKCmidKnuiA6vHz5uLr>), so any session (Claude Code on the web
 included) can read it from GitHub: `https://github.com/modlarsliljestrand/mod-design-system`.
 
 ## Using it
 
-When building anything mod-branded, read `project/README.md` first (the brand book), then
+When building anything MOD-branded, read `project/README.md` first (the brand book), then
 `project/tokens.json` for exact values and `project/components/bundle.css` + the component folders for
 markup. Embed the fonts from `project/fonts/` rather than a font CDN. Logos are in
 `project/assets/Logos/` (white file on dark grounds); icons in `project/assets/Icons/`.

@@ -1,6 +1,6 @@
-# Rules for every mod page
+# Rules for every MOD page
 
-These hold for every site, app and dashboard built for mod, on top of the tokens and components.
+These hold for every site, app and dashboard built for MOD, on top of the tokens and components.
 
 1. **Branded from the first draft.** Start from these tokens, the Poppins files and the real logo files. Never build a neutral version and brand it later.
 2. **Both themes.** Every colour comes from a token; the page works with `data-theme="light"` and `"dark"`, and it is looked at in both before it ships.

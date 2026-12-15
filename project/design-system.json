@@ -324,8 +324,8 @@
   },
   "lastChange": {
     "by": "Lars Liljestrand",
-    "at": "2026-12-14T14:01:50Z",
+    "at": "2026-12-15T09:06:54Z",
     "via": "Claude Code",
-    "note": "Names: mod is written MOD (capitals) wherever it means the company; MOD = Concept, Construct and Insikt. The brand book, token notes, previews and the system name follow it; file names and code identifiers stay."
+    "note": "Names: the group name stays mod:group in lower case (never MOD:group); the bare company word is MOD. Fixed in the brand book, the Badge README, the KeyValue preview and the badge token note."
   }
 }

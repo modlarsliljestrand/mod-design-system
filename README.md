@@ -7,8 +7,8 @@ manual *MOD – Grafisk manual v1.0* (2024).
 **Start here → [project/README.md](project/README.md)** (the brand book).
 
 This repo is a byte-for-byte copy of the design system kept on claude.ai
-(<https://claude.ai/artifact/AaJDKCmidKnuiA6vHz5uLr>), mirrored 2026-12-14 from version
-`1797256953-1e8f`. The files under `project/` are exactly the files published there; the logos and
+(<https://claude.ai/artifact/AaJDKCmidKnuiA6vHz5uLr>), mirrored 2026-12-15 from version
+`1797325632-4b66`. The files under `project/` are exactly the files published there; the logos and
 icons, which claude.ai stores as uploads, sit under `project/assets/<Group>/` with the names the
 system gives them.
 
@@ -47,6 +47,6 @@ sha256sum -c MANIFEST.sha256
 
 ## Rights
 
-The MOD name, logos and brand are MOD:group's; they are published here for reference, not under an
+The MOD name, logos and brand are mod:group's; they are published here for reference, not under an
 open licence. Poppins is © The Poppins Project Authors under the SIL Open Font License 1.1
 ([`project/assets/Fonts/Poppins-OFL.txt`](project/assets/Fonts/Poppins-OFL.txt)).
